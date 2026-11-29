@@ -158,6 +158,44 @@ section{position:relative}
 .up .hint{margin:0;padding:10px 12px;border-radius:10px;background:rgba(143,123,255,.08);border:1px dashed var(--line2);color:#D5DCEC;text-wrap:pretty}
 .up .hint.ph{color:#8394B5;font-style:italic}
 .up .hint b{display:block;font-size:12px;letter-spacing:.14em;color:var(--cyan);margin-bottom:2px}
+/* mod queue: stage chips, overview strip, queue number + 4-step tracker on each teaser card */
+.chip.sg-wait{background:rgba(163,177,204,.1);border-color:#5C6C8C;color:#B7C3DB}
+.chip.sg-model{background:rgba(143,123,255,.16);border-color:rgba(143,123,255,.6);color:#CBC2FF}
+.chip.sg-skills{background:rgba(53,224,208,.12);border-color:rgba(53,224,208,.6);color:#8FF2E8}
+.sg-skills i,.sg-test i{animation:blink 1.4s ease-in-out infinite}
+.chip.sg-test{background:rgba(255,181,71,.12);border-color:rgba(255,181,71,.55);color:#FFC97A}
+.chip.st b{font-family:var(--display);font-weight:800;margin-left:2px}
+.q-panel{margin:0 0 22px;padding:16px 16px 10px;border-radius:18px;background:linear-gradient(180deg,rgba(21,31,56,.9),rgba(15,22,40,.9));border:1px solid var(--line)}
+.q-panel .q-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px;margin-bottom:10px}
+.q-panel .q-h b{font-size:12px;letter-spacing:.14em;color:var(--cyan);text-transform:uppercase}
+.q-panel .q-h span{font-size:13px;color:#7C8DAE}
+.q-strip{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 12px;scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
+.q-tok{position:relative;flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:6px;width:82px;scroll-snap-align:start;color:inherit;text-decoration:none;border-radius:12px;padding:4px 0}
+.q-tok:not(:last-child)::after{content:"";position:absolute;top:34px;left:calc(50% + 30px);width:24px;height:2px;background:repeating-linear-gradient(90deg,var(--line2) 0 4px,transparent 4px 8px)}
+.q-tok .av{position:relative;width:60px;height:60px;border-radius:50%;overflow:hidden;background:radial-gradient(70% 80% at 50% 35%,#1A2547,#0A1020);border:2px solid var(--line2);transition:transform .2s,border-color .2s}
+.q-tok .av img{width:100%;height:100%;object-fit:contain;transform:scale(1.25);filter:brightness(0) drop-shadow(0 0 5px rgba(53,224,208,.8))}
+.q-tok .n{position:absolute;top:0;left:calc(50% + 14px);min-width:24px;height:24px;padding:0 6px;border-radius:999px;background:var(--grad);color:#060912;font-family:var(--display);font-weight:800;font-size:13px;line-height:24px;text-align:center;box-shadow:0 0 0 3px var(--panel)}
+.q-tok .lb{font-size:12px;color:#8394B5;white-space:nowrap}
+.q-tok[data-stage=skills] .av,.q-tok[data-stage=test] .av{border-color:var(--cyan);box-shadow:0 0 14px rgba(53,224,208,.45)}
+.q-tok[data-stage=skills] .lb{color:#8FF2E8}.q-tok[data-stage=test] .lb{color:#FFC97A}.q-tok[data-stage=model] .lb{color:#CBC2FF}
+.q-tok:hover .av,.q-tok:focus-visible .av{transform:translateY(-3px);border-color:var(--cyan)}
+.q-tok:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.up[data-q] .qbadge{position:absolute;right:10px;top:8px;z-index:2;display:flex;flex-direction:column;align-items:flex-end;line-height:1}
+.up[data-q] .qbadge small{font-size:11px;letter-spacing:.16em;color:#8394B5;text-transform:uppercase}
+.up[data-q] .qbadge b{font-family:var(--display);font-weight:800;font-size:44px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.up[data-stage=skills],.up[data-stage=test]{border-color:rgba(53,224,208,.45);box-shadow:0 0 0 1px rgba(53,224,208,.12),0 12px 40px -18px rgba(53,224,208,.45)}
+.up:target{border-color:var(--focus)}
+.stages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.stages li{display:flex;flex-direction:column;gap:5px;font-size:12px;color:#5E6E8F}
+.stages li::before{content:"";height:5px;border-radius:3px;background:var(--line)}
+.stages li.done::before{background:var(--grad)}
+.stages li.done{color:#A3B1CC}
+.stages li.cur{color:#E9EEF9;font-weight:700}
+.stages li.cur::before{background:var(--grad);animation:blink 1.6s ease-in-out infinite}
+#upList.q-grid{grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr))}
+#upList.q-grid .up h3{font-size:20px}
+.up-done-h{margin:34px 0 14px;font-size:14px;letter-spacing:.14em;color:#7C8DAE;text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){.stages li.cur::before,.sg-skills i,.sg-test i{animation:none}}
 .bar{height:8px;border-radius:99px;background:#18223D;overflow:hidden}
 .bar>span{display:block;height:100%;border-radius:99px;background:var(--grad);width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
 .meta{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:#8EA0C2}
@@ -431,7 +469,7 @@ footer p{margin:0;max-width:660px}
     <a href="courses.html" class="nav-course"><span data-i="navCourse">คอร์สสอนทำม็อด</span><i data-i="newTag">ใหม่</i></a>
     <a href="#vote" data-sec="vote" id="navVote" data-i="navVote" hidden>โหวตมอด</a>
     <a href="#wishes" data-sec="wishes" id="navWishes" data-i="navWish" hidden>คำขอชุมชน</a>
-    <a href="#upcoming" data-sec="upcoming" id="navUpcoming" data-i="navUpcoming" hidden>เร็วๆ นี้</a>
+    <a href="#upcoming" data-sec="upcoming" id="navUpcoming" data-i="navUpcoming" hidden>คิวตัวละคร</a>
     <a href="#testers" data-sec="testers" id="navTesters" data-i="navTesters" hidden>ผู้ทดสอบ</a>
     <a href="#install" data-sec="install" data-i="navInstall">วิธีติดตั้ง</a>
     <a href="#faq" data-sec="faq" data-i="navFaq">ปัญหาที่พบบ่อย</a>
@@ -566,13 +604,19 @@ footer p{margin:0;max-width:660px}
     <div class="wrap">
       <div class="sec-head" data-reveal>
         <div>
-          <div class="eyebrow" data-i="upTag">COMING SOON</div>
-          <h2 id="upTitle" data-i="upTitle">กำลังจะมา</h2>
-          <p data-i="upSub">ตัวละครที่กำลังทำอยู่ ใบ้ให้ดูก่อน เดาออกไหม?</p>
+          <div class="eyebrow" data-i="upTag">MOD QUEUE</div>
+          <h2 id="upTitle" data-i="upTitle">คิวตัวละคร</h2>
+          <p data-i="upSub">ลำดับตัวละครที่กำลังทำและรอคิว ใบ้ด้วยเงา เดาออกไหมว่าใคร?</p>
           <div class="legend" id="legend"></div>
         </div>
       </div>
+      <div class="q-panel" id="qPanel" data-reveal hidden>
+        <div class="q-h"><b data-i="qStripH">ลำดับคิวตอนนี้</b><span id="qUpd"></span></div>
+        <nav class="q-strip" id="qStrip" aria-label="ลำดับคิว"></nav>
+      </div>
       <div class="up-grid" id="upList"></div>
+      <h3 class="up-done-h" id="upDoneH" data-i="upDoneH" hidden>ทำเสร็จแล้ว รอเปิดตามเป้าผู้ติดตาม</h3>
+      <div class="up-grid" id="upDone" hidden></div>
       <div class="follow"><span data-i="followFirst">อยากรู้ก่อนใคร:</span><a class="btn ghost" data-link="tiktok">TikTok</a><a class="btn ghost" data-link="youtube">YouTube</a></div>
     </div>
   </section>
@@ -711,7 +755,8 @@ const CONFIG = {
   },
   hero: {"media": {"video": "video/hero/hero.mp4", "poster": "video/hero/hero.jpg", "loop": true}},
   steps: ["img/install/step-1.jpg", "img/install/step-2.jpg", "img/install/step-3.jpg", "img/install/step-4.jpg"],
-  upcoming: [{"id": "armored-titan", "status": "in_dev", "name": "Armored Titan 鎧の巨人", "host": "Pebbles", "hint": {"th": "ผ่าพิภพไททัน (Attack on Titan)", "en": "Attack on Titan"}, "progress": null, "eta": null, "silhouette": null, "clip": {"video": "video/armored-titan/reveal.mp4", "poster": "video/armored-titan/reveal.jpg"}}, {"id": "up8", "status": "in_dev", "name": null, "host": "Nomad", "hint": {"th": "นินจาสาวจากอีกสนามรบ ถือดาบเสี้ยวจันทร์สองเล่ม ฉีกมิติได้ในพริบตา", "en": "A ninja girl from another battlefield, twin crescent blades, tears dimensions in a blink"}, "progress": null, "eta": null, "silhouette": "img/teasers/up8.png"}],
+  upcoming: [{"id": "q-erza", "status": "in_dev", "queue": 1, "stage": "skills", "name": null, "host": "Shadowblade", "hint": {"th": "อัศวินสาวผมแดง เปลี่ยนชุดเกราะได้ในพริบตา ดาบนับร้อยเล่มรอคำสั่งเธอ", "en": "A red-haired knight who swaps armor in a blink, with a hundred swords at her command"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-erza.png"}, {"id": "q-priestess", "status": "in_dev", "queue": 2, "stage": "skills", "name": null, "host": "Martyr", "hint": {"th": "ปาร์ตี้แรกของเธอจบไม่สวย แต่เธอยังกำไม้เท้าแน่น แล้วสวดภาวนาต่อ", "en": "Her first party ended badly, but she still grips her staff and keeps praying"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-priestess.png"}, {"id": "q-hibari", "status": "in_dev", "queue": 3, "stage": "model", "name": null, "host": "Dark Lady", "hint": {"th": "ใครทำลายความสงบของโรงเรียน จะโดนขย้ำจนตาย", "en": "Disturb the peace of his school and you'll be bitten to death"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-hibari.png"}, {"id": "q-shiki", "status": "in_dev", "queue": 4, "stage": "wait", "name": null, "host": "Flint Beastwood", "hint": {"th": "ปืนของเขาทำจากเลือดตัวเอง และเขาเพิ่งรู้ว่าตัวเองไม่ใช่คนธรรมดา", "en": "His gun is made from his own blood, and he just learned he isn't human"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-shiki.png"}, {"id": "q-gungrave", "status": "in_dev", "queue": 5, "stage": "wait", "name": null, "host": null, "hint": {"th": "ตายไปแล้วครั้งหนึ่ง กลับมาพร้อมปืนคู่และโลงศพ เพื่อชำระแค้นเพื่อนรัก", "en": "Died once, came back with twin pistols and a coffin to settle a score with his best friend"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-gungrave.png"}, {"id": "q-gollum", "status": "in_dev", "queue": 6, "stage": "model", "name": null, "host": "Night Hound", "hint": {"th": "ของรักของข้า... อย่าแตะมันนะ", "en": "My precious... don't touch it"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-gollum.png"}, {"id": "q-akainu", "status": "in_dev", "queue": 7, "stage": "model", "name": null, "host": "Magmus", "hint": {"th": "ความยุติธรรมแบบสุดโต่ง กับหมัดที่ร้อนกว่าลาวา", "en": "Absolute justice, and fists hotter than lava"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-akainu.png"}, {"id": "q-lucy", "status": "in_dev", "queue": 8, "stage": "model", "name": null, "host": "Hellbringer", "hint": {"th": "พกกุญแจทองไว้ที่เอว แต่ละดอกเรียกเพื่อนจากอีกโลกมาช่วยสู้", "en": "Golden keys at her hip, each one calls a friend from another world"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-lucy.png"}, {"id": "q-enel", "status": "in_dev", "queue": 9, "stage": "model", "name": null, "host": "Thunderbringer", "hint": {"th": "ประกาศตัวเป็นพระเจ้าบนเกาะลอยฟ้า สายฟ้าทุกสายเป็นของเขา", "en": "Calls himself God of a sky island. Every bolt of lightning is his"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-enel.png"}, {"id": "q-zenitsu", "status": "in_dev", "queue": 10, "stage": "wait", "name": null, "host": null, "hint": {"th": "ตอนตื่นขี้ขลาดที่สุด แต่พอหลับไป ดาบของเขาเร็วกว่าฟ้าผ่า", "en": "A total coward when awake, but asleep his sword is faster than lightning"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-zenitsu.png"}, {"id": "q-nami", "status": "in_dev", "queue": 11, "stage": "wait", "name": null, "host": "Thunderbringer", "hint": {"th": "นักเดินเรือที่สั่งฟ้าฝนได้ด้วยกระบองอันเดียว", "en": "A navigator who commands the weather with a single staff"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-nami.png"}, {"id": "q-escanor", "status": "in_dev", "queue": 12, "stage": "wait", "name": null, "host": null, "hint": {"th": "ยิ่งพระอาทิตย์ขึ้นสูง ความหยิ่งของเขาก็ยิ่งสูงตาม", "en": "The higher the sun climbs, the higher his pride"}, "progress": null, "eta": null, "silhouette": "img/teasers/q-escanor.png"}, {"id": "armored-titan", "status": "in_dev", "name": "Armored Titan 鎧の巨人", "host": "Pebbles", "hint": {"th": "ผ่าพิภพไททัน (Attack on Titan)", "en": "Attack on Titan"}, "progress": null, "eta": null, "silhouette": null, "clip": {"video": "video/armored-titan/reveal.mp4", "poster": "video/armored-titan/reveal.jpg"}}, {"id": "up8", "status": "in_dev", "name": null, "host": "Nomad", "hint": {"th": "นินจาสาวจากอีกสนามรบ ถือดาบเสี้ยวจันทร์สองเล่ม ฉีกมิติได้ในพริบตา", "en": "A ninja girl from another battlefield, twin crescent blades, tears dimensions in a blink"}, "progress": null, "eta": null, "silhouette": "img/teasers/up8.png"}],
+  queueUpdated: "2026-11-29",
   wishes: {"csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ_sGC-c8vhM2jmpHUI_T-8F-vbsm6qOwA1XTSKZyK2R1dtUuIMwbSCzj33jw6wrzThsQD3cmRbogZa/pub?gid=716031424&single=true&output=csv", "items": []},
   installVideo: {"video": "video/install/howto.mp4", "poster": "video/install/howto.jpg"},
   milestone: {"goal": 1200, "current": 1102, "unlock": "Chopper", "img": "img/chopper.png", "count": {"th": "ผู้ติดตามรวมทุกช่อง (TikTok + YouTube)", "en": "followers across all channels (TikTok + YouTube)"}, "updated": "2026-11-28", "next": [{"goal": 1300, "unlock": "Kuzan", "img": "img/kuzan.png"}, {"goal": 1400, "unlock": "Armored Titan", "img": "img/armored-titan.png"}, {"goal": 1500, "unlock": "Kaido", "img": "img/kaido.png"}, {"goal": 1600, "unlock": "Airi", "img": "img/airi.png"}, {"goal": 1700, "unlock": "Blood Ancestor", "img": "img/blood-ancestor.png"}, {"goal": 1800, "unlock": "Zolda", "img": "img/zolda.png"}]},
@@ -743,7 +788,7 @@ const T = {
     host:"ฮีโร่ฐาน", download:"โหลดมอด", dlCount:"โหลดแล้ว {n} ครั้ง", soon:"เร็วๆ นี้", count:"มอด", none:"ไม่พบมอดที่ค้นหา", ver:"เวอร์ชัน",
     callTitle:"ก่อนเริ่ม: ต้องมี HoN Reborn - Mod Launcher", callText:"HoN Reborn - Mod Launcher คือโปรแกรมติดตั้งมอดฟรีที่ชุมชนทำขึ้น (ไม่ใช่ของ VoidWing) ติดตั้งก่อน แล้วค่อยเพิ่มไฟล์ .honmod ที่โหลดจากหน้านี้", callGet:"ดาวน์โหลด Mod Launcher", callCom:"เข้า HoN Reborn Discord", comFTitle:"HoN Reborn Discord", comFText:"พูดคุย • แจ้งบั๊ก • ขอ Mod • ติดตามอัปเดต", fbTitle:"กลุ่ม Facebook VoidWing", fbText:"ถามวิธีติดตั้ง • แจ้งบั๊ก • เสนอตัวละคร • โชว์คลิปที่คุณเล่น", fbBtn:"เข้ากลุ่ม Facebook", vdTitle:"Discord VoidWing", vdText:"server ของช่องเอง: พูดคุย • แจ้งปัญหาม็อด • ประกาศม็อดใหม่ • ห้องนักเรียนคอร์ส", vdBtn:"เข้า Discord VoidWing", comFBtn:"เข้า HoN Reborn Discord", ctTitle:"ติดต่อ", ctText:"ถามเรื่องมอด ปัญหาการติดตั้ง หรืองานร่วมกัน ทักได้ที่นี่ (หรือ DM ที่ TikTok / YouTube)", ctEmail:"อีเมล",
     navWish:"คำขอชุมชน", wishTag:"WISHLIST", wishTitle:"ตัวละครที่ชุมชนอยากได้", wishSub:"คำขอที่ส่งมาและผ่านการคัดแล้ว ยังไม่ใช่สัญญาว่าจะทำทุกตัว ตัวที่คนขอเยอะจะถูกเลือกเข้ารอบโหวต", wishCta:"ส่งคำขอของคุณ", wishCount:"{n} ตัวละคร · {m} คำขอ", wishBy:"ขอโดย", wishBase:"บน", wishHot:"{n} คนขอ", wishNoSkills:"ยังไม่ได้ระบุสกิล", wishAll:"ดูทั้งหมด ({n})", wishLess:"แสดงน้อยลง",
-    navVote:"โหวตมอด", voteTag:"VOTE", voteTitle:"โหวตมอดตัวต่อไป", voteSub:"ทุกรอบคัดตัวเลือกจากคำขอที่ส่งมา โหวตได้รอบละ 1 สัปดาห์ 3 อันดับแรกเข้าคิวที่จะทำแน่นอน (ยังไม่ระบุวันเสร็จ)", queueTitle:"คิวที่จะทำ", queueSub:"ตัวละครที่ชนะโหวตแล้ว เข้ารายการที่จะทำแน่นอน ลำดับการทำและวันเสร็จจะแจ้งอีกที", pastTitle:"รอบที่ผ่านมา", roundNow:"รอบนี้", roundEnds:"ปิดโหวต", leftDH:"เหลือ {d} วัน {h} ชม.", leftHM:"เหลือ {h} ชม. {m} นาที", leftM:"เหลือ {m} นาที", roundClosed:"ปิดโหวตแล้ว รอประกาศผล", votesWord:"โหวต", voteBtn:"โหวตเลย", voteReqBtn:"ส่งคำขอใหม่", voteTop3:"อันดับ 1-3 ตอนนี้ = เข้าคิวที่จะทำ", voteNoVotes:"ยังไม่มีโหวต", voteNote:"คะแนนอัปเดตเป็นระยะ ไม่ใช่ทันที", winnerWord:"เข้าคิว", topNow:"ติด 3 อันดับแรก", roundOf:"จบ", queueRound:"จากรอบ", stReleased:"พร้อมโหลด", stBeta:"ทดสอบ (Beta)", stDev:"กำลังพัฒนา", stSoon:"ใกล้เสร็จ", stTeaser:"แอบใบ้", notReady:"ยังไม่พร้อมโหลด", navUpcoming:"เร็วๆ นี้", upTag:"COMING SOON", upTitle:"กำลังจะมา", upSub:"ตัวละครที่กำลังทำอยู่ ดูตัวอย่างก่อนใคร", hintLabel:"คำใบ้", storyLabel:"จากเรื่อง", clipLabel:"คลิปเปิดตัว {name}", hintPh:"[คำใบ้: บอกใบ้ตัวละครแบบไม่เฉลย 1-2 บรรทัด]", unknownName:"???", hostUnknown:"ฮีโร่ฐาน: ???", progressLabel:"ความคืบหน้า", etaLabel:"คาดว่า", followFirst:"อยากรู้ก่อนใคร:",
+    navVote:"โหวตมอด", voteTag:"VOTE", voteTitle:"โหวตมอดตัวต่อไป", voteSub:"ทุกรอบคัดตัวเลือกจากคำขอที่ส่งมา โหวตได้รอบละ 1 สัปดาห์ 3 อันดับแรกเข้าคิวที่จะทำแน่นอน (ยังไม่ระบุวันเสร็จ)", queueTitle:"คิวที่จะทำ", queueSub:"ตัวละครที่ชนะโหวตแล้ว เข้ารายการที่จะทำแน่นอน ลำดับการทำและวันเสร็จจะแจ้งอีกที", pastTitle:"รอบที่ผ่านมา", roundNow:"รอบนี้", roundEnds:"ปิดโหวต", leftDH:"เหลือ {d} วัน {h} ชม.", leftHM:"เหลือ {h} ชม. {m} นาที", leftM:"เหลือ {m} นาที", roundClosed:"ปิดโหวตแล้ว รอประกาศผล", votesWord:"โหวต", voteBtn:"โหวตเลย", voteReqBtn:"ส่งคำขอใหม่", voteTop3:"อันดับ 1-3 ตอนนี้ = เข้าคิวที่จะทำ", voteNoVotes:"ยังไม่มีโหวต", voteNote:"คะแนนอัปเดตเป็นระยะ ไม่ใช่ทันที", winnerWord:"เข้าคิว", topNow:"ติด 3 อันดับแรก", roundOf:"จบ", queueRound:"จากรอบ", stReleased:"พร้อมโหลด", stBeta:"ทดสอบ (Beta)", stDev:"กำลังพัฒนา", stSoon:"ใกล้เสร็จ", stTeaser:"แอบใบ้", notReady:"ยังไม่พร้อมโหลด", navUpcoming:"คิวตัวละคร", upTag:"MOD QUEUE", upTitle:"คิวตัวละคร", upSub:"ลำดับตัวละครที่กำลังทำและรอคิว ใบ้ด้วยเงา เดาออกไหมว่าใคร? หลายตัวทำคู่กันได้ ตัวในคิวหลังเลยอาจขึ้นโมเดลก่อน", qStripH:"ลำดับคิวตอนนี้", qUpd:"อัปเดต {date}", qLabel:"คิว", qGo:"ไปที่คิว {n}", upDoneH:"ทำเสร็จแล้ว รอเปิดตามเป้าผู้ติดตาม", sg_wait:"รอคิว", sg_model:"ขึ้นโมเดล", sg_skills:"ทำสกิล", sg_test:"เทส", sgNow:"ขั้นตอนตอนนี้", hintLabel:"คำใบ้", storyLabel:"จากเรื่อง", clipLabel:"คลิปเปิดตัว {name}", hintPh:"[คำใบ้: บอกใบ้ตัวละครแบบไม่เฉลย 1-2 บรรทัด]", unknownName:"???", hostUnknown:"ฮีโร่ฐาน: ???", progressLabel:"ความคืบหน้า", etaLabel:"คาดว่า", followFirst:"อยากรู้ก่อนใคร:",
     watchYt:"ดูคลิปเต็มบน YouTube", watchTt:"ดูบน TikTok", tab3d:"3D", tabClip:"คลิป", view3d:"ดูโมเดล 3D", loading3d:"กำลังโหลดโมเดล...", err3d:"โหลดโมเดลไม่สำเร็จ ลองใหม่อีกครั้ง", hint3d:"ลากเพื่อหมุน · ท่ายืนในเกม", modelAlt:"โมเดล 3D ของ {name} (ท่ายืนในเกม)",
     descPh:"[คำอธิบายมอด: จุดเด่นและสกิล 1-2 บรรทัด]", trailerPh:"[คลิปตัวอย่างมอด {name}]", skillsTitle:"สกิล", skillHint:"กดที่สกิลเพื่อดูคลิป", playSkill:"ดูคลิปสกิล {k}: {name}", closeBtn:"ปิด", zoomShot:"ขยายภาพขั้นที่ {n}", prevBtn:"สกิลก่อนหน้า", nextBtn:"สกิลถัดไป", skillPh:"[คลิปสกิล {k}]", galleryTitle:"ภาพในเกม", galleryPh:"[ภาพ {n}]",
     instTag:"ติดตั้ง", instTitle:"ติดตั้งใน 4 ขั้น", shotPh:"[ภาพหน้าจอ Mod Launcher ขั้นที่ {n}]",
@@ -773,7 +818,7 @@ const T = {
     host:"Base hero", download:"Download", dlCount:"{n} downloads", soon:"Coming soon", count:"mods", none:"No mod matches your search", ver:"Version",
     callTitle:"Before you start: you need HoN Reborn - Mod Launcher", callText:"HoN Reborn - Mod Launcher is the free mod installer made by the community (not by VoidWing). Install it first, then add the .honmod file you download here.", callGet:"Download Mod Launcher", callCom:"Join HoN Reborn Discord", comFTitle:"HoN Reborn Discord", comFText:"Chat • Report bugs • Request mods • Follow updates", fbTitle:"VoidWing Facebook group", fbText:"Install help, bug reports, character ideas, and clips from players", fbBtn:"Join the Facebook group", vdTitle:"VoidWing Discord", vdText:"Our own server: chat • mod bug reports • new mod news • course student rooms", vdBtn:"Join VoidWing Discord", comFBtn:"Join HoN Reborn Discord", ctTitle:"Contact", ctText:"Questions about a mod, install problems or collaboration: reach out here (or DM on TikTok / YouTube).", ctEmail:"Email",
     navWish:"Wishlist", wishTag:"WISHLIST", wishTitle:"Characters the community wants", wishSub:"Requests that were sent in and approved. Not a promise to make every one; the most requested go into the vote rounds.", wishCta:"Send your request", wishCount:"{n} characters · {m} requests", wishBy:"Requested by", wishBase:"on", wishHot:"{n} requests", wishNoSkills:"No skills listed", wishAll:"Show all ({n})", wishLess:"Show less",
-    navVote:"Vote", voteTag:"VOTE", voteTitle:"Vote for the next mod", voteSub:"Each round is a short list picked from the requests I get. Voting stays open for 1 week; the top 3 go into the queue of mods that will be made (no release date promised).", queueTitle:"Queue", queueSub:"Characters that won a vote and are now on the list of mods that will be made. Order and release dates will be announced later.", pastTitle:"Past rounds", roundNow:"This round", roundEnds:"Closes", leftDH:"{d} d {h} h left", leftHM:"{h} h {m} min left", leftM:"{m} min left", roundClosed:"Voting closed, results coming", votesWord:"votes", voteBtn:"Vote now", voteReqBtn:"Request another", voteTop3:"Current top 3 = into the queue", voteNoVotes:"No votes yet", voteNote:"Counts refresh periodically, not instantly.", winnerWord:"In the queue", topNow:"In the top 3", roundOf:"ended", queueRound:"from", stReleased:"Available", stBeta:"Beta", stDev:"In development", stSoon:"Almost ready", stTeaser:"Teaser", notReady:"Not ready yet", navUpcoming:"Coming soon", upTag:"COMING SOON", upTitle:"Coming soon", upSub:"Characters in the works. A first look here before anyone else.", hintLabel:"HINT", storyLabel:"FROM", clipLabel:"{name} reveal clip", hintPh:"[Hint: a clue about the character without naming them, 1-2 lines]", unknownName:"???", hostUnknown:"Base hero: ???", progressLabel:"Progress", etaLabel:"Expected", followFirst:"Be the first to know:",
+    navVote:"Vote", voteTag:"VOTE", voteTitle:"Vote for the next mod", voteSub:"Each round is a short list picked from the requests I get. Voting stays open for 1 week; the top 3 go into the queue of mods that will be made (no release date promised).", queueTitle:"Queue", queueSub:"Characters that won a vote and are now on the list of mods that will be made. Order and release dates will be announced later.", pastTitle:"Past rounds", roundNow:"This round", roundEnds:"Closes", leftDH:"{d} d {h} h left", leftHM:"{h} h {m} min left", leftM:"{m} min left", roundClosed:"Voting closed, results coming", votesWord:"votes", voteBtn:"Vote now", voteReqBtn:"Request another", voteTop3:"Current top 3 = into the queue", voteNoVotes:"No votes yet", voteNote:"Counts refresh periodically, not instantly.", winnerWord:"In the queue", topNow:"In the top 3", roundOf:"ended", queueRound:"from", stReleased:"Available", stBeta:"Beta", stDev:"In development", stSoon:"Almost ready", stTeaser:"Teaser", notReady:"Not ready yet", navUpcoming:"Queue", upTag:"MOD QUEUE", upTitle:"Character queue", upSub:"Characters being made and waiting in line, shown as silhouettes. Can you guess who? Several are built side by side, so a later one may get its model first.", qStripH:"Queue right now", qUpd:"updated {date}", qLabel:"Queue", qGo:"Go to queue {n}", upDoneH:"Done, opening at follower goals", sg_wait:"Queued", sg_model:"Model", sg_skills:"Skills", sg_test:"Testing", sgNow:"Current step", hintLabel:"HINT", storyLabel:"FROM", clipLabel:"{name} reveal clip", hintPh:"[Hint: a clue about the character without naming them, 1-2 lines]", unknownName:"???", hostUnknown:"Base hero: ???", progressLabel:"Progress", etaLabel:"Expected", followFirst:"Be the first to know:",
     watchYt:"Watch the full video on YouTube", watchTt:"Watch on TikTok", tab3d:"3D", tabClip:"Clip", view3d:"View 3D model", loading3d:"Loading model...", err3d:"Could not load the model, try again", hint3d:"Drag to rotate · in-game idle", modelAlt:"3D model of {name} (in-game idle pose)",
     descPh:"[Mod description: highlights and skills, 1-2 lines]", trailerPh:"[{name} trailer clip]", skillsTitle:"Skills", skillHint:"Tap a skill to watch its clip", playSkill:"Watch skill {k} clip: {name}", closeBtn:"Close", zoomShot:"Enlarge step {n} screenshot", prevBtn:"Previous skill", nextBtn:"Next skill", skillPh:"[Skill {k} clip]", galleryTitle:"In-game shots", galleryPh:"[Shot {n}]",
     instTag:"INSTALL", instTitle:"Install in 4 steps", shotPh:"[Mod Launcher screenshot, step {n}]",
@@ -1112,40 +1157,75 @@ function initAnalytics() {
   document.head.appendChild(s);
   document.getElementById("anaNote").hidden = false;
 }
+const STAGES = ["wait", "model", "skills", "test"];
+function stageOf(u) { return STAGES.includes(u.stage) ? u.stage : "wait"; }
+function stageChip(sg, n) {
+  const c = el("span", "chip st sg-" + sg); c.append(el("i"), document.createTextNode(t("sg_" + sg)));
+  if (n) c.append(el("b", null, String(n)));
+  return c;
+}
+function upCard(u, i) {
+  const q = +u.queue > 0 ? +u.queue : 0, sg = stageOf(u);
+  const card = el("article", "up"); card.dataset.status = u.status || "teaser";
+  if (q) { card.dataset.q = String(q); card.dataset.stage = sg; card.id = "card-" + u.id; }
+  if (revealOnRender) { card.setAttribute("data-reveal", ""); card.style.setProperty("--d", (Math.min(i, 8) * 0.06) + "s"); } else card.classList.add("in");
+  let my;
+  if (u.clip && u.clip.video) my = slot(u.clip, t("clipLabel", { name: u.name || "" }), "r916");
+  else {
+    my = el("div", "mystery");
+    if (u.silhouette) { const im = el("img"); im.src = u.silhouette; im.alt = ""; im.loading = "lazy"; my.appendChild(im); } else my.appendChild(el("span", "q", "?"));
+  }
+  const w = el("div", "st-wrap"); w.appendChild(q ? stageChip(sg) : statusChip(u.status || "teaser")); my.appendChild(w);
+  if (q) { const qb = el("div", "qbadge"); qb.append(el("small", null, t("qLabel")), el("b", null, "#" + q)); my.appendChild(qb); }
+  card.appendChild(my);
+  card.appendChild(el("h3", null, u.name || t("unknownName")));
+  card.appendChild(el("div", "host", u.host ? t("host") + " " + u.host : t("hostUnknown")));
+  const h = pick(u.hint), hint = el("p", "hint" + (h ? "" : " ph"));
+  if (h) { hint.appendChild(el("b", null, t(u.clip ? "storyLabel" : "hintLabel"))); hint.appendChild(document.createTextNode(h)); } else hint.textContent = t("hintPh");
+  card.appendChild(hint);
+  if (q) {
+    const ol = el("ol", "stages"), at = STAGES.indexOf(sg); ol.setAttribute("aria-label", t("sgNow") + ": " + t("sg_" + sg));
+    STAGES.forEach((k, j) => { const li = el("li", j < at ? "done" : j === at ? "cur" : null, t("sg_" + k)); if (j === at) li.setAttribute("aria-current", "step"); ol.appendChild(li); });
+    card.appendChild(ol);
+  }
+  const eta = pick(u.eta);
+  if (typeof u.progress === "number") {
+    const pct = Math.max(0, Math.min(100, Math.round(u.progress)));
+    const bar = el("div", "bar"); bar.setAttribute("role", "progressbar"); bar.setAttribute("aria-label", t("progressLabel")); bar.setAttribute("aria-valuemin", "0"); bar.setAttribute("aria-valuemax", "100"); bar.setAttribute("aria-valuenow", String(pct));
+    const f = el("span"); bar.appendChild(f); card.appendChild(bar);
+    requestAnimationFrame(() => requestAnimationFrame(() => { f.style.width = pct + "%"; }));
+    const meta = el("div", "meta"); meta.append(el("span", null, t("progressLabel") + " " + pct + "%")); if (eta) meta.append(el("span", null, t("etaLabel") + " " + eta)); card.appendChild(meta);
+  } else if (eta) { const meta = el("div", "meta"); meta.append(el("span", null, t("etaLabel") + " " + eta)); card.appendChild(meta); }
+  return card;
+}
 function renderUpcoming() {
   const list = CONFIG.upcoming || [], sec = document.getElementById("upcoming"), nav = document.getElementById("navUpcoming");
   sec.hidden = nav.hidden = !list.length;
-  const box = document.getElementById("upList"); box.textContent = "";
-  const lg = document.getElementById("legend"); lg.textContent = "";
+  const box = document.getElementById("upList"), done = document.getElementById("upDone"), doneH = document.getElementById("upDoneH");
+  const panel = document.getElementById("qPanel"), strip = document.getElementById("qStrip"), upd = document.getElementById("qUpd");
+  const lg = document.getElementById("legend");
+  for (const n of [box, done, strip, lg]) n.textContent = "";
   if (!list.length) return;
-  for (const k of ["in_dev", "soon", "teaser"]) lg.appendChild(statusChip(k));
-  list.forEach((u, i) => {
-    const card = el("article", "up"); card.dataset.status = u.status || "teaser";
-    if (revealOnRender) { card.setAttribute("data-reveal", ""); card.style.setProperty("--d", (i * 0.08) + "s"); } else card.classList.add("in");
-    let my;
-    if (u.clip && u.clip.video) my = slot(u.clip, t("clipLabel", { name: u.name || "" }), "r916");
-    else {
-      my = el("div", "mystery");
-      if (u.silhouette) { const im = el("img"); im.src = u.silhouette; im.alt = ""; im.loading = "lazy"; my.appendChild(im); } else my.appendChild(el("span", "q", "?"));
+  const queue = list.filter(u => +u.queue > 0).sort((a, b) => a.queue - b.queue), rest = list.filter(u => !(+u.queue > 0));
+  if (queue.length) {
+    for (const sg of STAGES.slice().reverse()) { const n = queue.filter(u => stageOf(u) === sg).length; if (n) lg.appendChild(stageChip(sg, n)); }
+    strip.setAttribute("aria-label", t("qStripH"));
+    for (const u of queue) {
+      const sg = stageOf(u), a = el("a", "q-tok"); a.href = "#card-" + u.id; a.dataset.stage = sg; a.setAttribute("aria-label", t("qGo", { n: u.queue }) + " · " + t("sg_" + sg));
+      const av = el("span", "av"); if (u.silhouette) { const im = el("img"); im.src = u.silhouette; im.alt = ""; im.loading = "lazy"; av.appendChild(im); }
+      a.append(av, el("span", "n", String(u.queue)), el("span", "lb", t("sg_" + sg)));
+      strip.appendChild(a);
     }
-    const w = el("div", "st-wrap"); w.appendChild(statusChip(u.status || "teaser")); my.appendChild(w);
-    card.appendChild(my);
-    card.appendChild(el("h3", null, u.name || t("unknownName")));
-    card.appendChild(el("div", "host", u.host ? t("host") + " " + u.host : t("hostUnknown")));
-    const h = pick(u.hint), hint = el("p", "hint" + (h ? "" : " ph"));
-    if (h) { hint.appendChild(el("b", null, t(u.clip ? "storyLabel" : "hintLabel"))); hint.appendChild(document.createTextNode(h)); } else hint.textContent = t("hintPh");
-    card.appendChild(hint);
-    const eta = pick(u.eta);
-    if (typeof u.progress === "number") {
-      const pct = Math.max(0, Math.min(100, Math.round(u.progress)));
-      const bar = el("div", "bar"); bar.setAttribute("role", "progressbar"); bar.setAttribute("aria-label", t("progressLabel")); bar.setAttribute("aria-valuemin", "0"); bar.setAttribute("aria-valuemax", "100"); bar.setAttribute("aria-valuenow", String(pct));
-      const f = el("span"); bar.appendChild(f); card.appendChild(bar);
-      requestAnimationFrame(() => requestAnimationFrame(() => { f.style.width = pct + "%"; }));
-      const meta = el("div", "meta"); meta.append(el("span", null, t("progressLabel") + " " + pct + "%")); if (eta) meta.append(el("span", null, t("etaLabel") + " " + eta)); card.appendChild(meta);
-    } else if (eta) { const meta = el("div", "meta"); meta.append(el("span", null, t("etaLabel") + " " + eta)); card.appendChild(meta); }
-    box.appendChild(card);
-  });
-  hookEffects(box);
+    upd.textContent = CONFIG.queueUpdated ? t("qUpd", { date: fmtDate(CONFIG.queueUpdated) }) : "";
+  } else for (const k of ["in_dev", "soon", "teaser"]) lg.appendChild(statusChip(k));
+  panel.hidden = !queue.length;
+  if (!revealOnRender) panel.classList.add("in");
+  box.classList.toggle("q-grid", !!queue.length);
+  (queue.length ? queue : rest).forEach((u, i) => box.appendChild(upCard(u, i)));
+  const extra = queue.length ? rest : [];
+  done.hidden = doneH.hidden = !extra.length;
+  extra.forEach((u, i) => done.appendChild(upCard(u, i)));
+  hookEffects(box); if (extra.length) hookEffects(done);
 }
 
 /* ---- vote rounds: current round (candidates + live counts + countdown), queue (past winners), past rounds ---- */
