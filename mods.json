@@ -72,6 +72,15 @@
       "sha256": "2357609f9c7208b93e769ba8ad11ace31a1ae9a673d07d841a524f033ceb7a89",
       "size": 23367576,
       "notes": "VoidWing mod: Doraemon on Klanx"
+    },
+    "immortal-cultivator": {
+      "name": "Immortal Cultivator (Nascent Soul)",
+      "version": "0.7.0",
+      "releaseTag": "immortal-cultivator-v0.7.0",
+      "asset": "VoidWing_v0.7.0.honmod",
+      "sha256": "fe49f0c087670909d4592199e7387b51b707cb123a7a426b7a4788ff1124642d",
+      "size": 23594563,
+      "notes": "VoidWing mod: Immortal Cultivator (Nascent Soul) on The Gladiator"
     }
   }
 }
