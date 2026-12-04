@@ -497,6 +497,8 @@ footer .ana{margin:0 0 6px;font-size:12px;color:#7C8DAE}
 .shot-zoom .zm::after{content:"";position:absolute;left:16px;top:17px;width:6px;height:2px;background:var(--cyan);transform:rotate(45deg);transform-origin:left center}
 .lb.wide .lb-box{width:min(94vw,calc((100vh - 110px) * 1.78),1200px)}
 .lb-stage.free{aspect-ratio:auto;background:#000}
+.lb-stage.vid{aspect-ratio:16/9;background:#000}
+.lb-stage.vid video{object-fit:contain}
 .lb-stage.free img{display:block;width:100%;height:auto;max-height:calc(100vh - 110px);object-fit:contain}
 dialog.lb{padding:0;border:0;background:transparent;color:var(--ink);max-width:none;max-height:none;overflow:visible}
 dialog.lb::backdrop{background:rgba(3,5,12,.82);backdrop-filter:blur(4px)}
@@ -1720,7 +1722,7 @@ function openStudentClip(w) {
   if (!swv) {
     const d = document.createElement("dialog"); d.className = "lb wide";
     const box = el("div", "lb-box"), head = el("div", "lb-head"), tt = el("div", "lb-t"), x = el("button", "lb-btn", "\u00D7"); x.type = "button";
-    const stage = el("div", "lb-stage free"), v = el("video"); v.controls = true; v.playsInline = true; v.style.width = "100%"; v.style.maxHeight = "78vh";
+    const stage = el("div", "lb-stage vid"), v = el("video"); v.controls = true; v.playsInline = true;
     stage.appendChild(v); head.append(tt, x); box.append(head, stage); d.appendChild(box); document.body.appendChild(d);
     const release = () => { v.pause(); v.removeAttribute("src"); v.load(); };
     x.addEventListener("click", () => { d.close(); release(); });
