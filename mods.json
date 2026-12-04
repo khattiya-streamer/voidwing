@@ -73,6 +73,15 @@
       "size": 23367576,
       "notes": "VoidWing mod: Doraemon on Klanx"
     },
+    "chopper": {
+      "name": "Tony Tony Chopper",
+      "version": "0.3.4",
+      "releaseTag": "chopper-v0.3.4",
+      "asset": "Tony_Tony_Chopper_v0.3.4.honmod",
+      "sha256": "d43fdc4efe95c905b7a990d0a720bdb5425a96afe347ffd0f949f00e74f2e2b1",
+      "size": 35437916,
+      "notes": "VoidWing mod: Tony Tony Chopper on Rampage"
+    },
     "immortal-cultivator": {
       "name": "Immortal Cultivator (Nascent Soul)",
       "version": "0.7.4",
