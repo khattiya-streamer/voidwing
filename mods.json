@@ -90,6 +90,15 @@
       "sha256": "771a16922e83eb962deadc21b5806801ace4ee16e7372d5c06be6bdda035299b",
       "size": 23581736,
       "notes": "VoidWing mod: Immortal Cultivator (Nascent Soul) on The Gladiator"
+    },
+    "roselestia": {
+      "name": "Roselestia",
+      "version": "0.2.76",
+      "releaseTag": "roselestia-v0.2.76",
+      "asset": "Roselestia_v0.2.76.honmod",
+      "sha256": "1402e306cb97587cd0442165c5ff12af6d4a928f71ef59b7f909ed855ead9f68",
+      "size": 52340591,
+      "notes": "VoidWing mod: Roselestia on Artesia"
     }
   }
 }
