@@ -73,6 +73,15 @@
       "size": 23367576,
       "notes": "VoidWing mod: Doraemon on Klanx"
     },
+    "kuzan": {
+      "name": "Kuzan (Aokiji)",
+      "version": "0.34.4",
+      "releaseTag": "kuzan-v0.34.4",
+      "asset": "Kuzan_v0.34.4.honmod",
+      "sha256": "087d94aa4e8a3ac5bd81df830b23f86cc41c5159e7fea9c6a5f4670268f4e3f2",
+      "size": 30619703,
+      "notes": "VoidWing mod: Kuzan (Aokiji) on Ellonia"
+    },
     "chopper": {
       "name": "Tony Tony Chopper",
       "version": "0.3.4",
