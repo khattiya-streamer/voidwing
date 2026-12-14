@@ -108,6 +108,15 @@
       "sha256": "1402e306cb97587cd0442165c5ff12af6d4a928f71ef59b7f909ed855ead9f68",
       "size": 52340591,
       "notes": "VoidWing mod: Roselestia on Artesia"
+    },
+    "senor-pink": {
+      "name": "Senor Pink",
+      "version": "0.3.4",
+      "releaseTag": "senor-pink-v0.3.4",
+      "asset": "Magmus___Senor_Pink_v0.3.4.honmod",
+      "sha256": "ae2bcb6d5faaf0cead9368007745a902d08927dbfc2e51e895079382fe7d4218",
+      "size": 19682221,
+      "notes": "VoidWing mod: Senor Pink on Magmus"
     }
   }
 }
