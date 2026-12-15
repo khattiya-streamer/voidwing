@@ -102,11 +102,11 @@
     },
     "roselestia": {
       "name": "Roselestia",
-      "version": "0.2.76",
-      "releaseTag": "roselestia-v0.2.76",
-      "asset": "Roselestia_v0.2.76.honmod",
-      "sha256": "1402e306cb97587cd0442165c5ff12af6d4a928f71ef59b7f909ed855ead9f68",
-      "size": 52340591,
+      "version": "0.2.82",
+      "releaseTag": "roselestia-v0.2.82",
+      "asset": "Roselestia_v0.2.82.honmod",
+      "sha256": "4401f48eaa6849c8b2034165c53bcc6452cdfe9a82079760118d257f0a2d5555",
+      "size": 52340576,
       "notes": "VoidWing mod: Roselestia on Artesia"
     },
     "senor-pink": {
