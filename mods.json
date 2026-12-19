@@ -39,11 +39,11 @@
     },
     "yamamoto": {
       "name": "Yamamoto Genryusai",
-      "version": "0.7.42",
-      "releaseTag": "yamamoto-v0.7.42",
-      "asset": "Yamamoto_Genryusai_v0.7.42.honmod",
-      "sha256": "d4a483a3211cc6945dc0a4ca6036f5aee07029d439e5fef2c5b0efdccfdd74b7",
-      "size": 24294899,
+      "version": "0.7.43",
+      "releaseTag": "yamamoto-v0.7.43",
+      "asset": "Yamamoto_Genryusai_v0.7.43.honmod",
+      "sha256": "351957251fa296fb5e699d769795cb29ab020f38eeffa49d00996ad5ccbb9e10",
+      "size": 26922969,
       "notes": "VoidWing mod: Yamamoto Genryusai on Sand Wraith"
     },
     "gojo": {
