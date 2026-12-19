@@ -30,11 +30,11 @@
     },
     "shanks": {
       "name": "Shanks",
-      "version": "0.9.11",
-      "releaseTag": "shanks-v0.9.11",
-      "asset": "Shanks_v0.9.11.honmod",
-      "sha256": "1af28bf9ea1bcab43f78ce1547950afe5e9726ca1248303dcaaa3fc8ac8d3f46",
-      "size": 23367059,
+      "version": "0.9.12",
+      "releaseTag": "shanks-v0.9.12",
+      "asset": "Shanks_v0.9.12.honmod",
+      "sha256": "480f20671349026d12571e31bb50c3ab096c757c39262dfd7513a20d1f8778a7",
+      "size": 28725512,
       "notes": "VoidWing mod: Shanks on Nomad"
     },
     "yamamoto": {
