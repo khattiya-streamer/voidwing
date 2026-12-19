@@ -12,11 +12,11 @@
     },
     "jin-mori": {
       "name": "Jin Mori",
-      "version": "0.6.77",
-      "releaseTag": "jin-mori-v0.6.77",
-      "asset": "Jin_Mori__Monkey_King_v0.6.77.honmod",
-      "sha256": "ce30ab2acc01c51a31b1f336d2ad2e9abb0aaf0005b44c6dd3053a582e797e67",
-      "size": 14109668,
+      "version": "0.6.78",
+      "releaseTag": "jin-mori-v0.6.78",
+      "asset": "Jin_Mori__Monkey_King_v0.6.78.honmod",
+      "sha256": "d31b1682ea5ba34b08afb376acfaeaff39faf7f5eb9b2be8f4a70a8dac3e86d8",
+      "size": 18033923,
       "notes": "VoidWing mod: Jin Mori on Monkey King"
     },
     "yoruichi": {
