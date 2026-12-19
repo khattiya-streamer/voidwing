@@ -3,11 +3,11 @@
   "mods": {
     "aizen": {
       "name": "Aizen Sosuke",
-      "version": "1.2.114",
-      "releaseTag": "aizen-v1.2.114",
-      "asset": "aizen-mod_v1.2.114.honmod",
-      "sha256": "d5e0f94b01cbca5adf610b039f91fcf8f4985d19e1e8989e077b374c9bce815f",
-      "size": 15917638,
+      "version": "1.2.115",
+      "releaseTag": "aizen-v1.2.115",
+      "asset": "Aizen_Kinesis_v1.2.115.honmod",
+      "sha256": "9d658b695d215c13015f9616913770233cb5e56f601d826c3ac85477a50b8092",
+      "size": 18759963,
       "notes": "VoidWing mod: Aizen Sosuke on Kinesis"
     },
     "jin-mori": {
