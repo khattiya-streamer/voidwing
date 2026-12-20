@@ -57,11 +57,11 @@
     },
     "zoro": {
       "name": "Roronoa Zoro",
-      "version": "0.26.13",
-      "releaseTag": "zoro-v0.26.13",
-      "asset": "Zoro_v0.26.13.honmod",
-      "sha256": "e08e78230da9ee5b99f411894b10933b1da210a340b3c1f91d0898ae1315d4d4",
-      "size": 20341067,
+      "version": "0.26.14",
+      "releaseTag": "zoro-v0.26.14",
+      "asset": "Zoro_v0.26.14.honmod",
+      "sha256": "7ee1a029f0309b6ddc5860c53b8ba7c47f0b5c64aca9eec0659a1e00c4155e68",
+      "size": 23338103,
       "notes": "VoidWing mod: Roronoa Zoro on Swiftblade"
     },
     "doraemon": {
