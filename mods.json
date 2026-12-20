@@ -93,11 +93,11 @@
     },
     "immortal-cultivator": {
       "name": "Immortal Cultivator (Nascent Soul)",
-      "version": "0.7.5",
-      "releaseTag": "immortal-cultivator-v0.7.5",
-      "asset": "VoidWing_v0.7.5.honmod",
-      "sha256": "9b819f6f314bebc1d06dd871fcd4e396f798554b5a7daeff282c8b67326fbac2",
-      "size": 23583112,
+      "version": "0.7.6",
+      "releaseTag": "immortal-cultivator-v0.7.6",
+      "asset": "VoidWing_v0.7.6.honmod",
+      "sha256": "f74492d109e271165cbb91f29f92b58234c509b7d0ec658f37445acc50bd45c8",
+      "size": 23750546,
       "notes": "VoidWing mod: Immortal Cultivator (Nascent Soul) on The Gladiator"
     },
     "roselestia": {
