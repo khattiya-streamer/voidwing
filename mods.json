@@ -84,11 +84,11 @@
     },
     "chopper": {
       "name": "Tony Tony Chopper",
-      "version": "0.3.4",
-      "releaseTag": "chopper-v0.3.4",
-      "asset": "Tony_Tony_Chopper_v0.3.4.honmod",
-      "sha256": "d43fdc4efe95c905b7a990d0a720bdb5425a96afe347ffd0f949f00e74f2e2b1",
-      "size": 35437916,
+      "version": "0.3.5",
+      "releaseTag": "chopper-v0.3.5",
+      "asset": "Tony_Tony_Chopper_v0.3.5.honmod",
+      "sha256": "299610aa8d7c41e67515795b8e4ba10aac99f440052a69ef75d83bd8ef0ee6b8",
+      "size": 40746457,
       "notes": "VoidWing mod: Tony Tony Chopper on Rampage"
     },
     "immortal-cultivator": {
