@@ -66,11 +66,11 @@
     },
     "doraemon": {
       "name": "Doraemon",
-      "version": "0.6.8",
-      "releaseTag": "doraemon-v0.6.8",
-      "asset": "Doraemon_v0.6.8.honmod",
-      "sha256": "2357609f9c7208b93e769ba8ad11ace31a1ae9a673d07d841a524f033ceb7a89",
-      "size": 23367576,
+      "version": "0.6.9",
+      "releaseTag": "doraemon-v0.6.9",
+      "asset": "Doraemon_v0.6.9.honmod",
+      "sha256": "8034712850325a852cd902fd09c0887e9b6fc58d35c21bffd33d5dbbc9448eec",
+      "size": 30942831,
       "notes": "VoidWing mod: Doraemon on Klanx"
     },
     "kuzan": {
