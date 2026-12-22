@@ -145,6 +145,15 @@
       "size": 29138417,
       "notes": "VoidWing mod: Akainu Sakazuki on Magmus"
     },
+    "clorinde": {
+      "name": "Clorinde",
+      "version": "0.2.73",
+      "releaseTag": "clorinde-v0.2.73",
+      "asset": "Clorinde_v0.2.73.honmod",
+      "sha256": "a5e626e50dfe7f3ab5802f8b246622d0494cb149d8fecdcb6b4b6cdf694acd4a",
+      "size": 22261094,
+      "notes": "VoidWing mod: Clorinde on Bushwack"
+    },
     "immortal-cultivator": {
       "name": "Immortal Cultivator (Nascent Soul)",
       "version": "0.7.6",
