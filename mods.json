@@ -118,6 +118,15 @@
       "size": 22734974,
       "notes": "VoidWing mod: Rudeus on Chipper"
     },
+    "deku": {
+      "name": "Deku",
+      "version": "0.8.7",
+      "releaseTag": "deku-v0.8.7",
+      "asset": "Deku_v0.8.7.honmod",
+      "sha256": "272533df8ea48540cff5577695b6fd92e5543d0833659d35d3179fc7bdb694e7",
+      "size": 19013867,
+      "notes": "VoidWing mod: Deku on Devourer"
+    },
     "blood-ancestor": {
       "name": "Blood Ancestor 血祖",
       "version": "0.1.80",
