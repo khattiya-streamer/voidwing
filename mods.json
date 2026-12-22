@@ -100,6 +100,15 @@
       "size": 20793094,
       "notes": "VoidWing mod: Kamen Rider Zolda on Flint Beastwood"
     },
+    "gollum": {
+      "name": "Gollum",
+      "version": "0.5.6",
+      "releaseTag": "gollum-v0.5.6",
+      "asset": "Gollum_v0.5.6.honmod",
+      "sha256": "4c8d0f6431611a074809f3e0d3c994733223708640fdd2e93ce0bc7cdf9c7ef5",
+      "size": 22996877,
+      "notes": "VoidWing mod: Gollum on Night Hound"
+    },
     "blood-ancestor": {
       "name": "Blood Ancestor 血祖",
       "version": "0.1.80",
