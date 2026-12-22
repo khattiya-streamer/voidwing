@@ -109,6 +109,15 @@
       "size": 22996877,
       "notes": "VoidWing mod: Gollum on Night Hound"
     },
+    "rudeus": {
+      "name": "Rudeus",
+      "version": "0.4.25",
+      "releaseTag": "rudeus-v0.4.25",
+      "asset": "Rudeus_v0.4.25.honmod",
+      "sha256": "e7d161d2bbe0707568f661ae667ad91648e20fef6c09d14ff3a9875c8abe345e",
+      "size": 22734974,
+      "notes": "VoidWing mod: Rudeus on Chipper"
+    },
     "blood-ancestor": {
       "name": "Blood Ancestor 血祖",
       "version": "0.1.80",
