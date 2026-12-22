@@ -91,6 +91,15 @@
       "size": 66635533,
       "notes": "VoidWing mod: Kaido on Maliken"
     },
+    "blood-ancestor": {
+      "name": "Blood Ancestor 血祖",
+      "version": "0.1.80",
+      "releaseTag": "blood-ancestor-v0.1.80",
+      "asset": "Blood_Ancestor_v0.1.80.honmod",
+      "sha256": "f0e10d2428ea4a0f31083e5d656e9b957482efa589fe3065bba782d0accd9c87",
+      "size": 29797270,
+      "notes": "VoidWing mod: Blood Ancestor 血祖 on Blood Hunter"
+    },
     "chopper": {
       "name": "Tony Tony Chopper",
       "version": "0.3.5",
