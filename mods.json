@@ -91,6 +91,15 @@
       "size": 66635533,
       "notes": "VoidWing mod: Kaido on Maliken"
     },
+    "zolda": {
+      "name": "Kamen Rider Zolda",
+      "version": "0.2.21",
+      "releaseTag": "zolda-v0.2.21",
+      "asset": "Kamen_Rider_Zolda_v0.2.21.honmod",
+      "sha256": "13aa267b724ce9eb55298bcbf0d99b6b9ef9decfdc5003d5fe7c2d66c2cf7c08",
+      "size": 20793094,
+      "notes": "VoidWing mod: Kamen Rider Zolda on Flint Beastwood"
+    },
     "blood-ancestor": {
       "name": "Blood Ancestor 血祖",
       "version": "0.1.80",
