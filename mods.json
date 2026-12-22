@@ -91,6 +91,15 @@
       "size": 40746457,
       "notes": "VoidWing mod: Tony Tony Chopper on Rampage"
     },
+    "armored-titan": {
+      "name": "Armored Titan 鎧の巨人",
+      "version": "0.5.10",
+      "releaseTag": "armored-titan-v0.5.10",
+      "asset": "Armored_Titan_v0.5.10.honmod",
+      "sha256": "311e9bebf9ff4d1dbd54bbeece4b5ecde455c21f5ff9cc9c20dd0a2c6694daac",
+      "size": 22621761,
+      "notes": "VoidWing mod: Armored Titan 鎧の巨人 on Pebbles"
+    },
     "immortal-cultivator": {
       "name": "Immortal Cultivator (Nascent Soul)",
       "version": "0.7.6",
