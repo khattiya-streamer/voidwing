@@ -118,6 +118,15 @@
       "size": 22028839,
       "notes": "VoidWing mod: Dracule Mihawk on Gunblade"
     },
+    "akainu": {
+      "name": "Akainu Sakazuki",
+      "version": "0.2.130",
+      "releaseTag": "akainu-v0.2.130",
+      "asset": "Akainu_v0.2.130.honmod",
+      "sha256": "4044d3997e7995e1784ff18695d3b0904d7213dea6d5566be2f0897e270841fe",
+      "size": 29138417,
+      "notes": "VoidWing mod: Akainu Sakazuki on Magmus"
+    },
     "immortal-cultivator": {
       "name": "Immortal Cultivator (Nascent Soul)",
       "version": "0.7.6",
