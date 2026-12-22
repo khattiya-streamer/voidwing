@@ -163,6 +163,15 @@
       "size": 22261094,
       "notes": "VoidWing mod: Clorinde on Bushwack"
     },
+    "nami": {
+      "name": "Nami",
+      "version": "0.3.50",
+      "releaseTag": "nami-v0.3.50",
+      "asset": "Nami_v0.3.50.honmod",
+      "sha256": "d18b4c9e35666203dc78c4b4c96a57a420c3b205142f42800b1e6aa80915f61a",
+      "size": 26164011,
+      "notes": "VoidWing mod: Nami on Thunderbringer"
+    },
     "immortal-cultivator": {
       "name": "Immortal Cultivator (Nascent Soul)",
       "version": "0.7.6",
