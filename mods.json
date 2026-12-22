@@ -243,6 +243,15 @@
       "sha256": "1a0775e7b0496c8770570bf1c53974607de8ca639ef91adbe1232a229aa6c2bc",
       "size": 22670256,
       "notes": "VoidWing mod: Wildmutt on Predator"
+    },
+    "original-ui": {
+      "name": "VoidWing - Original UI",
+      "version": "1.0.0",
+      "releaseTag": "original-ui-v1.0.0",
+      "asset": "VoidWing___Original_UI_v1.0.0.honmod",
+      "sha256": "c72cb30fb924356428889609935c538234f1a9c8d83eb512dcf5a30271c68865",
+      "size": 22317269,
+      "notes": "VoidWing mod: VoidWing - Original UI on ทุกฮีโร่ / All heroes"
     }
   }
 }
