@@ -246,10 +246,10 @@
     },
     "original-ui": {
       "name": "VoidWing - Original UI",
-      "version": "1.0.0",
-      "releaseTag": "original-ui-v1.0.0",
-      "asset": "VoidWing___Original_UI_v1.0.0.honmod",
-      "sha256": "c72cb30fb924356428889609935c538234f1a9c8d83eb512dcf5a30271c68865",
+      "version": "1.0.1",
+      "releaseTag": "original-ui-v1.0.1",
+      "asset": "VoidWing___Original_UI_v1.0.1.honmod",
+      "sha256": "ec87d495be60fc03c51c5cb852d1bccc3ece0dbf4d0f58fd8c27fcee68069830",
       "size": 22317269,
       "notes": "VoidWing mod: VoidWing - Original UI on ทุกฮีโร่ / All heroes"
     }
