@@ -207,6 +207,15 @@
       "sha256": "ae2bcb6d5faaf0cead9368007745a902d08927dbfc2e51e895079382fe7d4218",
       "size": 19682221,
       "notes": "VoidWing mod: Senor Pink on Magmus"
+    },
+    "wildmutt": {
+      "name": "Wildmutt",
+      "version": "0.2.19",
+      "releaseTag": "wildmutt-v0.2.19",
+      "asset": "Wildmutt_v0.2.19.honmod",
+      "sha256": "1a0775e7b0496c8770570bf1c53974607de8ca639ef91adbe1232a229aa6c2bc",
+      "size": 22670256,
+      "notes": "VoidWing mod: Wildmutt on Predator"
     }
   }
 }
