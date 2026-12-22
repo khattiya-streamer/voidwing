@@ -100,6 +100,15 @@
       "size": 22621761,
       "notes": "VoidWing mod: Armored Titan 鎧の巨人 on Pebbles"
     },
+    "mihawk": {
+      "name": "Dracule Mihawk",
+      "version": "0.1.88",
+      "releaseTag": "mihawk-v0.1.88",
+      "asset": "Mihawk_v0.1.88.honmod",
+      "sha256": "748f7b1a33dbbb021a03abf70763e237fd73b61bd57fe83c2d0f22bbf4302195",
+      "size": 22028839,
+      "notes": "VoidWing mod: Dracule Mihawk on Gunblade"
+    },
     "immortal-cultivator": {
       "name": "Immortal Cultivator (Nascent Soul)",
       "version": "0.7.6",
