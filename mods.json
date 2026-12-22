@@ -100,6 +100,15 @@
       "size": 40746457,
       "notes": "VoidWing mod: Tony Tony Chopper on Rampage"
     },
+    "airi": {
+      "name": "Dimension Breaker Airi",
+      "version": "0.3.38",
+      "releaseTag": "airi-v0.3.38",
+      "asset": "Dimension_Breaker_Airi_v0.3.38.honmod",
+      "sha256": "eb5f38a63bb28ac6091c8a0b9db3ce4d8f4c9243d99e208f6df0accb6c49096e",
+      "size": 32500769,
+      "notes": "VoidWing mod: Dimension Breaker Airi on Nomad"
+    },
     "armored-titan": {
       "name": "Armored Titan 鎧の巨人",
       "version": "0.5.10",
