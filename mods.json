@@ -127,6 +127,15 @@
       "size": 19013867,
       "notes": "VoidWing mod: Deku on Devourer"
     },
+    "singha-master": {
+      "name": "Singha Master",
+      "version": "0.15.1",
+      "releaseTag": "singha-master-v0.15.1",
+      "asset": "Singha_Master_v0.15.1.honmod",
+      "sha256": "b5946013d226b2ab062c8cb93f7cfc58ede48da8ddf57d7165f488222cea0d19",
+      "size": 23138141,
+      "notes": "VoidWing mod: Singha Master on Drunken Master"
+    },
     "blood-ancestor": {
       "name": "Blood Ancestor 血祖",
       "version": "0.1.80",
