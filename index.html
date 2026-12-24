@@ -1778,6 +1778,7 @@ function renderMods() {
   hookEffects(list);
 }
 
+CONFIG.students = CONFIG.students.filter(w => w.id !== "jao-pain-flux");
 /* ---- student works: CONFIG.students (written by _channel/showcase/build.py --site) ---- */
 let swCat = "all", swv = null;
 const num = (x) => x == null ? "\u2014" : x.toLocaleString(lang === "th" ? "th-TH" : "en-US");
